@@ -1,0 +1,1 @@
+{"dependencies":{"hono":"^4.6.0"},"devDependencies":{"@cloudflare/workers-types":"^4.20241200.0","typescript":"^5.7.0","wrangler":"^3.99.0"},"name":"planforge-worker","private":true,"scripts":{"deploy":"wrangler deploy","dev":"wrangler dev --local --port 8787","typecheck":"tsc --noEmit"},"type":"module","version":"1.0.0"}

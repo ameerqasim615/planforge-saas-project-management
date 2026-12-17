@@ -1,0 +1,16 @@
+name = "planforge-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# Local development works with zero Cloudflare account:
+#   npx wrangler d1 migrations apply planforge-db --local
+#   npx wrangler dev --local
+# For deployment, create the D1 database (free tier) and paste its id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "planforge-db"
+database_id = "49b9954d-e8ec-4b21-9136-9f65e8f8a0dd"
+migrations_dir = "../migrations"
+
+# JWT_SECRET is a Worker secret in production (wrangler secret put JWT_SECRET).
+# Local dev: copy .dev.vars.example to .dev.vars.
